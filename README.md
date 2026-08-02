@@ -397,7 +397,6 @@ This script loads the saved model and performs inference on sample Resume–JD i
 - Perform systematic hyperparameter optimization.
 - Incorporate skill extraction and skill-gap analysis.
 - Support PDF and DOCX resume uploads.
-- Rank multiple resumes for a single job description.
 - Develop a Streamlit-based recruiter dashboard.
 - Deploy the application on a cloud platform.
 
